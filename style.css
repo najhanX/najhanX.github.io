@@ -6,7 +6,7 @@ body {
 }
 
 section {
-  margin: 0.5rem auto;
+  margin: 0.5rem 1.5rem;
   padding: 1rem;
   justify-content: center;
   align-items: center;
@@ -63,13 +63,24 @@ section {
 
 .keahlian-section div {
   width: 100%;
-  background-color: rgb(215, 215, 215);
+  max-width: 1024px;
+  padding: 5px;
+  background-color: #d7d7d7;
+  transition: background-color 0.5s ease-in-out;
   margin: 5px auto;
   border-radius: 7px;
   -webkit-border-radius: 7px;
   -moz-border-radius: 7px;
   -ms-border-radius: 7px;
   -o-border-radius: 7px;
+  -webkit-transition: background-color 0.3s ease-in-out;
+  -moz-transition: background-color 0.5s ease-in-out;
+  -ms-transition: background-color 0.5s ease-in-out;
+  -o-transition: background-color 0.5s ease-in-out;
+}
+
+.keahlian-section div:hover {
+  background-color: #a8a8a8;
 }
 
 .keahlian-section div p {
